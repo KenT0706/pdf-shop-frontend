@@ -1,6 +1,6 @@
 // src/components/Hero.jsx
 import React from 'react';
-import { Zap, Lock, Truck, ArrowRight } from 'lucide-react';
+import { Zap, Lock, Truck, ArrowRight, ChevronRight, Play } from 'lucide-react';
 
 export function Hero() {
   const styles = `
@@ -78,13 +78,25 @@ export function Hero() {
             </div>
           </div>
 
-          <button
-            onClick={() => document.getElementById('shop-products')?.scrollIntoView({ behavior: 'smooth' })}
-            className="inline-flex items-center gap-3 bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-600 hover:to-blue-700 text-white px-8 py-4 rounded-xl font-bold shadow-2xl hover:shadow-cyan-500/50 transition-all duration-300 transform hover:scale-105 active:scale-95 w-fit"
-          >
-            Explore Resources
-            <ArrowRight className="w-5 h-5" />
-          </button>
+        <div className="flex flex-wrap items-center gap-4">
+  <button
+    onClick={() => document.getElementById('shop-products')?.scrollIntoView({ behavior: 'smooth' })}
+    className="inline-flex items-center gap-3 bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-600 hover:to-blue-700 text-white px-8 py-4 rounded-xl font-bold shadow-2xl hover:shadow-cyan-500/50 transition-all duration-300 transform hover:scale-105 active:scale-95"
+  >
+    Explore Resources
+    <ArrowRight className="w-5 h-5" />
+  </button>
+
+  <a
+    href="https://notebooklm.link.google/MUMaa9KNPSRz"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="inline-flex items-center gap-3 bg-white/10 hover:bg-white/20 border border-white/30 text-white px-8 py-4 rounded-xl font-bold backdrop-blur-md transition-all duration-300 transform hover:scale-105 active:scale-95"
+  >
+    <Play className="w-5 h-5" />
+    Watch Overview Video
+  </a>
+</div>
         </div>
       </div>
     </>
